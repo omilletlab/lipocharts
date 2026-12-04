@@ -1,0 +1,50 @@
+site_name: LipoCharts
+site_description: Age- and sex-specific reference quantile positions for NMR lipoprotein parameters.
+site_url: https://omilletlab.github.io/lipocharts/
+
+repo_url: https://github.com/omilletlab/lipocharts
+repo_name: omilletlab/lipocharts
+edit_uri: ""
+
+theme:
+  name: mkdocs
+  navigation_depth: 3
+
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.superfences
+  - pymdownx.snippets:
+      check_paths: true
+
+plugins:
+  - search
+  - mkdocstrings:
+      handlers:
+        python:
+          paths: [src]
+          options:
+            docstring_style: numpy
+            show_source: false
+            show_root_heading: true
+            heading_level: 3
+
+nav:
+  - Home: index.md
+  - Methods: methods.md
+  - Command line: cli.md
+  - Report: report.md
+  - Graphical interface: gui.md
+  - API reference: api.md
+  - Deployment: deployment.md
+  - Changelog: changelog.md
+  - Development:
+      - Reference table export: development/model-export.md
+      - Example data: development/examples.md
+      - App style: development/app-style.md
+
+# Local file, not part of the site.
+exclude_docs: |
+  development/decisions.md

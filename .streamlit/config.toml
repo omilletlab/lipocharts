@@ -1,0 +1,25 @@
+# Streamlit settings. Streamlit Community Cloud reads only this file, at the
+# repository root. Keep in sync with src/lipocharts/app/settings.py (checked by
+# tests/test_app.py); `lipocharts gui` passes the same settings as flags.
+
+[server]
+maxUploadSize = 20
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#356B9E"
+linkColor = "#2A5077"
+textColor = "#1F2933"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F1F5F9"
+borderColor = "#CBD5E1"
+showWidgetBorder = true
+font = "sans-serif"
+baseFontSize = 17
+baseRadius = "0.5rem"

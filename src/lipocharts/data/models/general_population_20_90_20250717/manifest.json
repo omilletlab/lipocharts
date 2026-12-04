@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "model_id": "general_population_20_90_20250717",
+  "description": "Age- and sex-specific reference quantiles (QGAM predictions at integer ages) of NMR lipoprotein parameters, general population, ages 20-90.",
+  "reference": "Conde R, Gil-Redondo R, et al. eBioMedicine 2025;122:106021.",
+  "exported_by": "scripts/r/export_reference_models.R",
+  "exported_with": "R 4.6.2",
+  "age_range": [20, 90],
+  "sexes": ["female", "male"],
+  "n_variables": 113,
+  "n_rows": 16046,
+  "columns": {
+    "p1": "quantile_limit_down",
+    "p2": "quantile_down",
+    "p3": "quantile",
+    "p4": "quantile_up",
+    "p5": "quantile_limit_up",
+    "q1": "value_limit_down",
+    "q2": "value_down",
+    "q3": "value",
+    "q4": "value_up",
+    "q5": "value_limit_up"
+  },
+  "sources": [
+    {
+      "file": "all_models_general_population_20_90_20250717.rds",
+      "sha256": "5b5c1ee4d631a0621d10fc0c1a7f36cf06da0a7fdff00de1fc3cc899f0b587c5",
+      "variables": ["ABA1", "H1A1", "H1A2", "H1CH", "H1FC", "H1PL", "H1TG", "H2A1", "H2A2", "H2CH", "H2FC", "H2PL", "H2TG", "H3A1", "H3A2", "H3CH", "H3FC", "H3PL", "H3TG", "H4A1", "H4A2", "H4CH", "H4FC", "H4PL", "H4TG", "HDA1", "HDA2", "HDCH", "HDFC", "HDPL", "HDTG", "IDAB", "IDCH", "IDFC", "IDPL", "IDPN", "IDTG", "L1AB", "L1CH", "L1FC", "L1PL", "L1PN", "L1TG", "L2AB", "L2CH", "L2FC", "L2PL", "L2PN", "L2TG", "L3AB", "L3CH", "L3FC", "L3PL", "L3PN", "L3TG", "L4AB", "L4CH", "L4FC", "L4PL", "L4PN", "L4TG", "L5AB", "L5CH", "L5FC", "L5PL", "L5PN", "L5TG", "L6AB", "L6CH", "L6FC", "L6PL", "L6PN", "L6TG", "LDAB", "LDCH", "LDFC", "LDHD", "LDPL", "LDPN", "LDTG", "TBPN", "TPA1", "TPA2", "TPAB", "TPCH", "TPTG", "V1CH", "V1FC", "V1PL", "V1TG", "V2CH", "V2FC", "V2PL", "V2TG", "V3CH", "V3FC", "V3PL", "V3TG", "V4CH", "V4FC", "V4PL", "V4TG", "V5CH", "V5FC", "V5PL", "V5TG", "VLAB", "VLCH", "VLFC", "VLPL", "VLPN", "VLTG"],
+      "probs": [0.025, 0.25, 0.5, 0.75, 0.975],
+      "provenance": "QGAM models described in the reference publication."
+    },
+    {
+      "file": "model_LDL.rds",
+      "sha256": "fc9c62b65d5ba5de570d2a30f72df9e973710e3073300c33e3dad86d43021ed3",
+      "variables": ["LDL5_LDL2"],
+      "probs": [0.1, 0.25, 0.5, 0.75, 0.9],
+      "provenance": "P10/P90 table; not described in the reference publication."
+    }
+  ],
+  "files": {
+    "quantiles.csv": "1e2631738faf41764d5945bc02477737a1b41f185ab6cffc99a9993bedf90b08"
+  }
+}

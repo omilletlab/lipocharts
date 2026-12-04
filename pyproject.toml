@@ -1,0 +1,88 @@
+[project]
+name = "lipocharts"
+version = "1.0.0"
+description = "Age- and sex-specific reference quantile positions for NMR lipoprotein parameters."
+readme = "README.md"
+requires-python = ">=3.11"
+# Custom licence (academic and non-commercial research use), as metscore.
+license = "LicenseRef-CIC-bioGUNE-Academic-NonCommercial"
+license-files = ["LICENSE"]
+authors = [{ name = "Rubén Gil-Redondo" }]
+dependencies = [
+    "matplotlib>=3.8",
+    "metscore",
+    "numpy>=1.26",
+    "pandas>=2.2.2",
+]
+
+[project.optional-dependencies]
+excel = [
+    "openpyxl>=3.1.5",
+]
+app = [
+    "lipocharts[excel]",
+    "streamlit>=1.67",
+]
+
+[project.scripts]
+lipocharts = "lipocharts.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+# Dependencies file for Streamlit Community Cloud only; not part of the package.
+exclude = ["src/lipocharts/app/requirements.txt"]
+
+[dependency-groups]
+dev = [
+    "openpyxl>=3.1.5",
+    "pypdf>=5.0",
+    "pytest>=8.3",
+    "ruff>=0.8",
+    "streamlit>=1.67",
+]
+docs = [
+    "mkdocs>=1.6.1",
+    "mkdocstrings[python]>=0.27",
+    "pymdown-extensions>=10.0",
+]
+
+[tool.uv]
+default-groups = ["dev", "docs"]
+
+[tool.uv.sources]
+metscore = { git = "https://github.com/omilletlab/metscore", rev = "v1.0.1" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "src/lipocharts"]
+addopts = [
+    "-ra", "--strict-markers", "--strict-config", "--doctest-modules",
+    # Importing the app entry point runs the page; it is tested with AppTest.
+    "--ignore=src/lipocharts/app/streamlit_app.py",
+]
+xfail_strict = true
+# Fragmented frames must not come from package code (pandas 3 drop() splits blocks).
+filterwarnings = ["error::pandas.errors.PerformanceWarning"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = [
+    "E",   # pycodestyle errors
+    "W",   # pycodestyle warnings
+    "F",   # pyflakes
+    "I",   # import sorting
+    "B",   # flake8-bugbear
+    "UP",  # pyupgrade
+    "NPY", # NumPy-specific rules
+    "PD",  # pandas-vet
+    "RUF", # ruff-specific rules
+]
+
+[tool.ruff.lint.pydocstyle]
+convention = "numpy"

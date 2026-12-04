@@ -1,0 +1,129 @@
+code,label,group,unit,origin,formula,formula_status,source,phase
+ABA1,Apo-B/Apo-A1,Calculated parameters,,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+AIP,Atherogenic index of plasma (biochemical),Ratio,,derived_lab,TG / HDLC,confirmed,Supplementary Table S12,2
+AIP_NMR,Atherogenic index of plasma (NMR),Ratio,,derived_nmr,TPTG / HDCH,confirmed,Supplementary Table S12,2
+H1A1,HDL-1 Apo-A1,Apo-A1,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+H1A1_H1A2_ratio,H1A1 / H1A2 ratio,Ratio,,derived_nmr,H1A1 / H1A2,confirmed,Supplementary Table S12,2
+H1A2,HDL-1 Apo-A2,Apo-A2,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+H1CH,HDL-1 Cholesterol,Cholesterol,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+H1FC,HDL-1 Free Cholesterol,Free Cholesterol,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+H1PL,HDL-1 Phospholipids,Phospholipids,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+H1TG,HDL-1 Triglycerides,Triglycerides,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+H2A1,HDL-2 Apo-A1,Apo-A1,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+H2A1_H2A2_ratio,H2A1 / H2A2 ratio,Ratio,,derived_nmr,H2A1 / H2A2,confirmed,Supplementary Table S12,2
+H2A2,HDL-2 Apo-A2,Apo-A2,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+H2CH,HDL-2 Cholesterol,Cholesterol,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+H2FC,HDL-2 Free Cholesterol,Free Cholesterol,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+H2PL,HDL-2 Phospholipids,Phospholipids,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+H2TG,HDL-2 Triglycerides,Triglycerides,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+H3A1,HDL-3 Apo-A1,Apo-A1,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+H3A1_H3A2_ratio,H3A1 / H3A2 ratio,Ratio,,derived_nmr,H3A1 / H3A2,confirmed,Supplementary Table S12,2
+H3A2,HDL-3 Apo-A2,Apo-A2,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+H3CH,HDL-3 Cholesterol,Cholesterol,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+H3FC,HDL-3 Free Cholesterol,Free Cholesterol,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+H3PL,HDL-3 Phospholipids,Phospholipids,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+H3TG,HDL-3 Triglycerides,Triglycerides,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+H4A1,HDL-4 Apo-A1,Apo-A1,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+H4A1_H4A2_ratio,H4A1 / H4A2 ratio,Ratio,,derived_nmr,H4A1 / H4A2,confirmed,Supplementary Table S12,2
+H4A2,HDL-4 Apo-A2,Apo-A2,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+H4CH,HDL-4 Cholesterol,Cholesterol,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+H4FC,HDL-4 Free Cholesterol,Free Cholesterol,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+H4PL,HDL-4 Phospholipids,Phospholipids,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+H4TG,HDL-4 Triglycerides,Triglycerides,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+HDA1,HDL Apo-A1,Apo-A1,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+HDA1_HDA2_ratio,HDA1 / HDA2 ratio,Ratio,,derived_nmr,HDA1 / HDA2,confirmed,Supplementary Table S12,2
+HDA2,HDL Apo-A2,Apo-A2,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+HDCH,HDL Cholesterol,Cholesterol,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+HDFC,HDL Free Cholesterol,Free Cholesterol,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+HDLC,HDL cholesterol,Biochemical,mg/dL,lab,,,Supplementary Table S12,2
+HDPL,HDL Phospholipids,Phospholipids,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+HDTG,HDL Triglycerides,Triglycerides,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+IDAB,IDL Apo-B,Apo-B,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+IDCH,IDL Cholesterol,Cholesterol,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+IDFC,IDL Free Cholesterol,Free Cholesterol,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+IDPL,IDL Phospholipids,Phospholipids,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+IDPN,IDL Particle Number,Calculated parameters,nmol/L,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+IDTG,IDL Triglycerides,Triglycerides,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+L1AB,LDL-1 Apo-B,Apo-B,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+L1CH,LDL-1 Cholesterol,Cholesterol,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+L1FC,LDL-1 Free Cholesterol,Free Cholesterol,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+L1PL,LDL-1 Phospholipids,Phospholipids,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+L1PN,LDL-1 Particle Number,Calculated parameters,nmol/L,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+L1TG,LDL-1 Triglycerides,Triglycerides,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+L2AB,LDL-2 Apo-B,Apo-B,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+L2CH,LDL-2 Cholesterol,Cholesterol,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+L2FC,LDL-2 Free Cholesterol,Free Cholesterol,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+L2PL,LDL-2 Phospholipids,Phospholipids,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+L2PN,LDL-2 Particle Number,Calculated parameters,nmol/L,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+L2TG,LDL-2 Triglycerides,Triglycerides,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+L3AB,LDL-3 Apo-B,Apo-B,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+L3CH,LDL-3 Cholesterol,Cholesterol,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+L3FC,LDL-3 Free Cholesterol,Free Cholesterol,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+L3PL,LDL-3 Phospholipids,Phospholipids,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+L3PN,LDL-3 Particle Number,Calculated parameters,nmol/L,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+L3TG,LDL-3 Triglycerides,Triglycerides,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+L4AB,LDL-4 Apo-B,Apo-B,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+L4CH,LDL-4 Cholesterol,Cholesterol,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+L4FC,LDL-4 Free Cholesterol,Free Cholesterol,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+L4PL,LDL-4 Phospholipids,Phospholipids,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+L4PN,LDL-4 Particle Number,Calculated parameters,nmol/L,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+L4TG,LDL-4 Triglycerides,Triglycerides,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+L5AB,LDL-5 Apo-B,Apo-B,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+L5CH,LDL-5 Cholesterol,Cholesterol,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+L5FC,LDL-5 Free Cholesterol,Free Cholesterol,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+L5PL,LDL-5 Phospholipids,Phospholipids,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+L5PN,LDL-5 Particle Number,Calculated parameters,nmol/L,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+L5TG,LDL-5 Triglycerides,Triglycerides,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+L6AB,LDL-6 Apo-B,Apo-B,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+L6CH,LDL-6 Cholesterol,Cholesterol,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+L6FC,LDL-6 Free Cholesterol,Free Cholesterol,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+L6PL,LDL-6 Phospholipids,Phospholipids,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+L6PN,LDL-6 Particle Number,Calculated parameters,nmol/L,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+L6TG,LDL-6 Triglycerides,Triglycerides,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+LDAB,LDL Apo-B,Apo-B,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+LDCH,LDL Cholesterol,Cholesterol,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+LDFC,LDL Free Cholesterol,Free Cholesterol,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+LDHD,LDL-Chol/HDL-Chol,Calculated parameters,,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+LDL5_LDL2,HD/LD-LDL,Calculated parameters,,derived_nmr,L5PN / L2PN,confirmed,legacy R report script,1
+LDLC,LDL cholesterol,Biochemical,mg/dL,derived_lab,TC - HDLC - TG/5 if TG < 400 mg/dL; otherwise TC/0.948 - HDLC/0.971 - (TG/8.56 + TG * (TC - HDLC)/2140 - TG^2/16100),confirmed,Supplementary Table S12,2
+LDLHDL,,,,,,pending,not found in reference/ or Table S12,
+LDPL,LDL Phospholipids,Phospholipids,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+LDPN,LDL Particle Number,Calculated parameters,nmol/L,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+LDTG,LDL Triglycerides,Triglycerides,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+TBPN,Total Particle Number,Calculated parameters,nmol/L,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+TC,Total cholesterol,Biochemical,mg/dL,lab,,,Supplementary Table S12,2
+TG,Total triglycerides,Biochemical,mg/dL,lab,,,Supplementary Table S12,2
+TPA1,Apo-A1,Apo-A1,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+TPA1_TPA2_ratio,TPA1 / TPA2 ratio,Ratio,,derived_nmr,TPA1 / TPA2,confirmed,Supplementary Table S12,2
+TPA2,Apo-A2,Apo-A2,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+TPAB,Apo-B,Apo-B,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+TPCH,Total Cholesterol,Cholesterol,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+TPTG,Triglycerides,Triglycerides,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+V1CH,VLDL-1 Cholesterol,Cholesterol,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+V1FC,VLDL-1 Free Cholesterol,Free Cholesterol,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+V1PL,VLDL-1 Phospholipids,Phospholipids,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+V1TG,VLDL-1 Triglycerides,Triglycerides,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+V2CH,VLDL-2 Cholesterol,Cholesterol,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+V2FC,VLDL-2 Free Cholesterol,Free Cholesterol,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+V2PL,VLDL-2 Phospholipids,Phospholipids,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+V2TG,VLDL-2 Triglycerides,Triglycerides,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+V3CH,VLDL-3 Cholesterol,Cholesterol,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+V3FC,VLDL-3 Free Cholesterol,Free Cholesterol,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+V3PL,VLDL-3 Phospholipids,Phospholipids,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+V3TG,VLDL-3 Triglycerides,Triglycerides,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+V4CH,VLDL-4 Cholesterol,Cholesterol,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+V4FC,VLDL-4 Free Cholesterol,Free Cholesterol,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+V4PL,VLDL-4 Phospholipids,Phospholipids,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+V4TG,VLDL-4 Triglycerides,Triglycerides,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+V5CH,VLDL-5 Cholesterol,Cholesterol,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+V5FC,VLDL-5 Free Cholesterol,Free Cholesterol,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+V5PL,VLDL-5 Phospholipids,Phospholipids,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+V5TG,VLDL-5 Triglycerides,Triglycerides,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+VLAB,VLDL Apo-B,Apo-B,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+VLCH,VLDL Cholesterol,Cholesterol,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+VLFC,VLDL Free Cholesterol,Free Cholesterol,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+VLPL,VLDL Phospholipids,Phospholipids,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+VLPN,VLDL Particle Number,Calculated parameters,nmol/L,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+VLTG,VLDL Triglycerides,Triglycerides,mg/dL,bruker,,,Bruker B.I.LISA lipo_results.xml (PL-5009); Supplementary Table S12,1
+nonHDLC,non-HDL cholesterol,Biochemical,mg/dL,lab,,,Supplementary Table S12,2
+remC,Remnant cholesterol,Biochemical,mg/dL,derived_lab,TC - HDLC - LDLC,confirmed,Supplementary Table S12,2

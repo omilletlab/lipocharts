@@ -1,0 +1,7 @@
+# Dependencies for Streamlit Community Cloud, which reads the requirements file
+# next to the entry point (src/lipocharts/app/streamlit_app.py) before the
+# repository root (where uv.lock would take precedence).
+# metscore is pinned here because pip ignores [tool.uv.sources] in
+# pyproject.toml; keep the tag equal to that one (checked by tests/test_app.py).
+metscore @ git+https://github.com/omilletlab/metscore@v1.0.1
+.[app]

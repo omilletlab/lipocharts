@@ -1,0 +1,24 @@
+{
+  "generated_by": "scripts/r/make_golden_qps.R",
+  "r_version": "4.6.2",
+  "packages": {
+    "dplyr": "1.2.1",
+    "tidyr": "1.3.2"
+  },
+  "legacy_code": {
+    "file": "labutils/R/qps_functions.R",
+    "sha256": "0f9fc97084050fb2550f9a45b5bc1523a09e6a0b9b758dbeae5f81450020657a"
+  },
+  "legacy_tables": [
+    {
+      "file": "all_models_general_population_20_90_20250717.rds",
+      "sha256": "5b5c1ee4d631a0621d10fc0c1a7f36cf06da0a7fdff00de1fc3cc899f0b587c5"
+    },
+    {
+      "file": "model_LDL.rds",
+      "sha256": "fc9c62b65d5ba5de570d2a30f72df9e973710e3073300c33e3dad86d43021ed3"
+    }
+  ],
+  "seed": 20251128,
+  "grid_ages": [20, 55, 90]
+}

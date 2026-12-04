@@ -1,0 +1,29 @@
+reference/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+
+# Documentation build
+site/
+
+# Local data and outputs (never committed)
+/data/
+/output/
+
+# Local working notes, temporary (never committed)
+/notes/
+.env
+
+# Local working files and credentials (never committed)
+CLAUDE.md
+STATUS.md
+docs/development/decisions.md
+.claude/
+credentials*.json
