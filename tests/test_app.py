@@ -394,13 +394,16 @@ def test_root_config_matches_settings() -> None:
 
 def test_requirements_pin_metscore_as_pyproject() -> None:
     pyproject = tomllib.loads((ROOT / "pyproject.toml").read_text())
-    source = pyproject["tool"]["uv"]["sources"]["metscore"]
+    (metscore,) = [
+        d for d in pyproject["project"]["dependencies"] if d.startswith("metscore")
+    ]
+    assert re.fullmatch(r"metscore @ git\+https://\S+@[0-9a-f]{40}", metscore)
     lines = [
         line
         for line in (APP_DIR / "requirements.txt").read_text().splitlines()
         if line and not line.startswith("#")
     ]
-    assert lines == [f"metscore @ git+{source['git']}@{source['rev']}", ".[app]"]
+    assert lines == [metscore, ".[app]"]
 
 
 def test_no_shared_streamlit_caches() -> None:

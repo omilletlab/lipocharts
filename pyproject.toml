@@ -10,7 +10,9 @@ license-files = ["LICENSE"]
 authors = [{ name = "Rubén Gil-Redondo" }]
 dependencies = [
     "matplotlib>=3.8",
-    "metscore",
+    # metscore v1.0.1, pinned by commit (a tag can move). Not on PyPI. Keep
+    # equal to src/lipocharts/app/requirements.txt (checked by a test).
+    "metscore @ git+https://github.com/omilletlab/metscore@02730b558ca39892aa2ffab0ed36ec771e16f61b",
     "numpy>=1.26",
     "pandas>=2.2.2",
 ]
@@ -52,8 +54,8 @@ docs = [
 [tool.uv]
 default-groups = ["dev", "docs"]
 
-[tool.uv.sources]
-metscore = { git = "https://github.com/omilletlab/metscore", rev = "v1.0.1" }
+[tool.hatch.metadata]
+allow-direct-references = true
 
 [tool.pytest.ini_options]
 testpaths = ["tests", "src/lipocharts"]

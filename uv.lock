@@ -762,7 +762,7 @@ docs = [
 requires-dist = [
     { name = "lipocharts", extras = ["excel"], marker = "extra == 'app'" },
     { name = "matplotlib", specifier = ">=3.8" },
-    { name = "metscore", git = "https://github.com/omilletlab/metscore?rev=v1.0.1" },
+    { name = "metscore", git = "https://github.com/omilletlab/metscore?rev=02730b558ca39892aa2ffab0ed36ec771e16f61b" },
     { name = "numpy", specifier = ">=1.26" },
     { name = "openpyxl", marker = "extra == 'excel'", specifier = ">=3.1.5" },
     { name = "pandas", specifier = ">=2.2.2" },
@@ -1006,7 +1006,7 @@ wheels = [
 [[package]]
 name = "metscore"
 version = "1.0.1"
-source = { git = "https://github.com/omilletlab/metscore?rev=v1.0.1#02730b558ca39892aa2ffab0ed36ec771e16f61b" }
+source = { git = "https://github.com/omilletlab/metscore?rev=02730b558ca39892aa2ffab0ed36ec771e16f61b#02730b558ca39892aa2ffab0ed36ec771e16f61b" }
 dependencies = [
     { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
     { name = "numpy", version = "2.5.5", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },

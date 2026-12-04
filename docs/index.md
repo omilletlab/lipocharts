@@ -28,10 +28,9 @@ cd lipocharts
 uv sync --extra app          # without "--extra app": no graphical interface
 ```
 
-With pip, install `metscore` first, because pip does not read uv's sources:
+With pip, from the same clone:
 
 ```bash
-python -m pip install "metscore @ git+https://github.com/omilletlab/metscore@v1.0.1"
 python -m pip install ".[app]"
 ```
 

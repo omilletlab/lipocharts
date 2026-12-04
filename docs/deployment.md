@@ -70,9 +70,9 @@ delete the app and deploy it again.
 - `src/lipocharts/app/requirements.txt`, next to the entry point. Community
   Cloud reads the dependency file next to the entry point first. A file at
   the repository root would lose to `uv.lock`. It installs the package
-  itself with its app extra (`.[app]`) and pins `metscore` from GitHub,
-  because pip ignores `[tool.uv.sources]`. Keep that tag equal to the one in
-  `pyproject.toml` (a test checks it).
+  itself with its app extra (`.[app]`) and pins `metscore` to a commit on
+  GitHub. Keep that line equal to the dependency in `pyproject.toml` (a test
+  checks it).
 - `.streamlit/config.toml` at the repository root. It is the only Streamlit
   configuration Community Cloud reads. A test keeps it in sync with
   `src/lipocharts/app/settings.py`, which the local launcher uses.

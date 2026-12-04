@@ -23,7 +23,7 @@ Community Cloud).
 ## Installation
 
 LipoCharts requires Python 3.11 or newer and is not on PyPI. Its `metscore`
-dependency is installed from GitHub (tag `v1.0.1`). With
+dependency (v1.0.1, pinned by commit) is installed from GitHub. With
 [uv](https://docs.astral.sh/uv/), from a clone of this repository:
 
 ```bash
@@ -33,10 +33,9 @@ uv sync                     # API and command line
 uv sync --extra app         # plus the graphical interface
 ```
 
-With pip, install `metscore` first, because pip does not read uv's sources:
+With pip, from the same clone:
 
 ```bash
-python -m pip install "metscore @ git+https://github.com/omilletlab/metscore@v1.0.1"
 python -m pip install ".[app]"    # or "." without the graphical interface
 ```
 

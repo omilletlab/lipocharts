@@ -4,6 +4,14 @@ All notable changes to LipoCharts are listed here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow
 `MAJOR.MINOR.PATCH`.
 
+## [Unreleased]
+
+### Changed
+
+- `metscore` (v1.0.1) is a direct dependency on a GitHub commit, in the package
+  metadata and in the Community Cloud requirements. `pip install` now gets it
+  without a previous step and never looks for it on PyPI.
+
 ## [1.0.0] - 2026-12-04
 
 First version: a Python port of the legacy R workflow
