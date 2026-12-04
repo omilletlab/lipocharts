@@ -7,6 +7,8 @@ Community Cloud. It is a thin layer over the Python API: reading, pairing,
 validation and computation are done by the same functions as the CLI, so
 results are identical.
 
+The public web app is at <https://lipocharts.streamlit.app/>.
+
 ## Running it locally
 
 ```bash

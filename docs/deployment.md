@@ -104,7 +104,7 @@ used: the file next to the entry point is read first (Streamlit documentation,
 
 ### Visibility
 
-The app is public. The privacy behaviour of the app (no files or results kept)
+The app is public, at <https://lipocharts.streamlit.app/>. The privacy behaviour of the app (no files or results kept)
 is described in [Graphical interface](gui.md#privacy).
 
 ## Documentation site

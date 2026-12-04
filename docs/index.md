@@ -10,6 +10,8 @@ described in Conde, Gil-Redondo et al., *eBioMedicine* 2025;122:106021 (see
 
 The Python package and the command are named `lipocharts`.
 
+**Web app:** <https://lipocharts.streamlit.app/>
+
 !!! warning "Not a risk estimator"
     Quantile positions describe where a value lies in the reference population.
     They are not a cardiovascular risk estimate and must not be used as one.

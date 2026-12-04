@@ -12,6 +12,8 @@ ways to use it: a Python API, a command-line interface, and a graphical
 interface (a Streamlit app that runs on your computer or on Streamlit
 Community Cloud).
 
+**Web app:** <https://lipocharts.streamlit.app/>
+
 > **Not a risk estimator.** Quantile positions describe where a value lies in
 > the reference population. They are not a cardiovascular risk estimate.
 
